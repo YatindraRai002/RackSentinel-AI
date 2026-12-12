@@ -1,0 +1,30 @@
+/data/
+/models/
+/runs/
+/yolov8n-seg.pt
+/frontend/node_modules/
+/frontend/dist/
+/.venv-vision/
+**/__pycache__/
+*.py[cod]
+*.joblib
+*.pt
+*.pth
+*.pte
+# Large datasets
+data/*.csv
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Model files
+*.pt
+*.pth
+*.h5
+*.onnx
+
+# Jupyter
+.ipynb_checkpoints/
